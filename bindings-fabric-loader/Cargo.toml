@@ -1,6 +1,6 @@
 [package]
 name = "oxidizemc-bindings-fabric-loader"
-version = "0.0.0-dev1"
+version = "0.0.0-dev.1"
 
 [dependencies]
 java-spaghetti = { git = "https://github.com/Dirbaio/java-spaghetti", rev = "cef9ce16773133fe3c44843b72717d4b678e9f6f" }
