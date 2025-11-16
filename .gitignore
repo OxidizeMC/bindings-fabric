@@ -1,0 +1,6 @@
+**/target
+**/jars
+**/cargo-check.txt
+**/java-spaghetti-output.txt
+/scripts/java-spaghetti-gen.exe
+/scripts/java-spaghetti

@@ -1,0 +1,37 @@
+input:
+  - ./jars/fabric-loader-0.17.3.jar
+  - ../common-jars/java-21-base.jar
+output: full-bindings.rs
+
+proxy_package: com/github/pitchblacknights/oxidizemc/proxy
+proxy_output: ./java-proxy
+
+rules:
+  - match:
+      - net/fabricmc/api/**
+      - net/fabricmc/loader/api/**
+    doc_pattern:
+      class_url_pattern: "https://maven.fabricmc.net/docs/fabric-loader-0.17.3/{CLASS}.html"
+      method_url_pattern: "https://maven.fabricmc.net/docs/fabric-loader-0.17.3/{CLASS}.html#{METHOD}({ARGUMENTS})"
+      constructor_url_pattern: "https://maven.fabricmc.net/docs/fabric-loader-0.17.3/{CLASS}.html#{CLASS.INNER}({ARGUMENTS})"
+      field_url_pattern: "https://maven.fabricmc.net/docs/fabric-loader-0.17.3/{CLASS}.html#{FIELD}"
+
+  - match:
+      - net/fabricmc/api/**
+      - net/fabricmc/loader/api/**
+      - java/util/Collection
+      - java/util/function/Consumer
+      - java/util/function/BiConsumer
+      - java/lang/String
+      - java/lang/Class
+      - java/lang/Throwable
+      - java/lang/StackTraceElement
+      - java/lang/Object
+    include: true
+
+  - match:
+      - net/fabricmc/api/ClientModInitializer
+      - net/fabricmc/api/DedicatedServerModInitializer
+      - net/fabricmc/api/ModInitializer
+      - net/fabricmc/loader/api/entrypoint/PreLaunchEntrypoint
+    proxy: true
