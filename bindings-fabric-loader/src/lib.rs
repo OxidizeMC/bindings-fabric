@@ -1,3 +1,4 @@
+#![feature(arbitrary_self_types)]
 #![allow(unused_imports)]
 #![allow(non_camel_case_types)]
 #![allow(dead_code)]
@@ -6,7 +7,6 @@
 #![allow(non_snake_case)]
 #![allow(clippy::all)]
 #![allow(unsafe_code)]
-#![feature(arbitrary_self_types)]
 pub mod java;
 pub mod net;
 mod util;

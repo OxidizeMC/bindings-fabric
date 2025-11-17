@@ -1,8 +1,7 @@
 [workspace]
 resolver = "3"
-members = ["bindings-fabric-api", "bindings-fabric-loader"]
+members = ["bindings-fabric-api", "bindings-fabric-loader", "xtask"]
 package.edition = "2024"
 package.authors = ["PitchBlackNights <pitchblacknights@proton.me>"]
 package.license = "MIT"
 package.repository = "https://github.com/oxidizemc/bindings-fabric"
-

@@ -1,6 +1,5 @@
 **/target
 **/jars
-**/cargo-check.txt
-**/java-spaghetti-output.txt
-/scripts/java-spaghetti-gen.exe
-/scripts/java-spaghetti
+**/cargo-check-output.txt
+**/java-oxide-output.txt
+/xtask/xtask-temp
