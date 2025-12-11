@@ -1,10 +1,10 @@
 [package]
 name = "oxidizemc-bindings-fabric-api"
-version = "0.0.0-dev.1"
+version = "1.21.10-dev.1"
 edition.workspace = true
 authors.workspace = true
 license.workspace = true
 repository.workspace = true
 
 [dependencies]
-java-spaghetti = { git = "https://github.com/Dirbaio/java-spaghetti", rev = "cef9ce16773133fe3c44843b72717d4b678e9f6f" }
+java-oxide = { git = "https://github.com/OxidizeMC/java-oxide", rev = "52dfa3d26a31d7a43aaeefdcba4483749b866a9a" }

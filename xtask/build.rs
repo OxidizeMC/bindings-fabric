@@ -21,9 +21,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         &mut file,
         "pub const BINDPATH_FABRIC_LOADER: &str = {:?};
         pub const BINDPATH_FABRIC_API: &str = {:?};
+        pub const BINDPATH_TEST: &str = {:?};
         pub const BINDING_PATHS: [&str; 2] = [BINDPATH_FABRIC_LOADER, BINDPATH_FABRIC_API];",
         bindpath("bindings-fabric-loader"),
         bindpath("bindings-fabric-api"),
+        bindpath("bindings-test")
     )
     .unwrap();
     file.flush().unwrap();

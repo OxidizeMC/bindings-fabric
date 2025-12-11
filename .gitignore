@@ -3,3 +3,4 @@
 **/cargo-check-output.txt
 **/java-oxide-output.txt
 /xtask/xtask-temp
+/bindings-test
